@@ -258,5 +258,10 @@ Task requirements covered:
 
 ---
 
-**Author:** Darshan Basavant Kavale*
+**Author**:Darshan Basavant Kavale
 
+- GitHub: [Darshan-Kavale](https://github.com/Darshan-Kavale)
+- LinkedIn: [Darshan Kavale](https://linkedin.com/in/darshan-kavale-1524ab375)
+
+**Internship:** CodeAlpha AI Internship
+**Task:** Task 02 – Chatbot for FAQs
