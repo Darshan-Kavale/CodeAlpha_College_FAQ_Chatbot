@@ -258,5 +258,5 @@ Task requirements covered:
 
 ---
 
-**Author:** *Your Name*
-**Internship:** CodeAlpha AI Internship
+**Author:** Darshan Basavant Kavale*
+
